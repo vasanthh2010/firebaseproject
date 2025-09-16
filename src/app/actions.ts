@@ -39,11 +39,11 @@ export async function performAnalysis(
       accountMetadata: {
         accountAgeDays: predictableScore(rng, 1, 3650),
         profileCompleteness: predictableScore(rng, 20, 100),
-        followerFollowingRatio: parseFloat(rng.random() * 50).toFixed(2),
+        followerFollowingRatio: parseFloat(rng.random() * 50),
         usernameConsistency: predictableScore(rng, 30, 100),
       },
       behavioralActivity: {
-        postingFrequency: parseFloat(rng.random() * 10).toFixed(2),
+        postingFrequency: parseFloat(rng.random() * 10),
         engagementQuality: predictableScore(rng, 10, 100),
         followUnfollowPatterns: predictableScore(rng, 10, 100),
         interactionAuthenticity: authenticityResult.authenticityScore,
